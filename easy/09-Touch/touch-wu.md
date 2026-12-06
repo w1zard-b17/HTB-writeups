@@ -1,4 +1,17 @@
-# TOUCH — Hack The Box Writeup
+<div align="center">
+  <img src="touch_banner.png" alt="TOUCH - Hack The Box Machine Writeup" width="100%">
+</div>
+
+<div align="center">
+
+![HTB](https://img.shields.io/badge/Hack%20The%20Box-Machine-9FEF00?style=flat&logo=hackthebox&logoColor=black)
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=flat)
+![OS](https://img.shields.io/badge/OS-Windows-informational?style=flat&logo=windows&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Pwned-9FEF00?style=flat)
+
+</div>
+
+---
 
 ## Overview
 
